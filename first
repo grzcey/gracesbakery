@@ -1,0 +1,18 @@
+/app
+  /page.tsx
+  /recipes
+    /page.tsx
+    /[id]
+      /page.tsx
+  /add
+    /page.tsx
+  /edit
+    /[id]
+      /page.tsx
+
+/lib
+  supabase.ts
+
+/components
+  RecipeCard.tsx
+  Navbar.tsx
